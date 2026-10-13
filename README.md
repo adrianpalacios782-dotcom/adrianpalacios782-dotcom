@@ -74,7 +74,7 @@ Desarrollador enfocado en **aplicaciones de escritorio y desarrollo web**. Me gu
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=adrianpalacios782-dotcom&show_icons=true&hide_border=true&locale=es&include_all_commits=true" alt="Estadísticas de GitHub" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=adrianpalacios782-dotcom&hide_border=true&locale=es" alt="Racha de contribuciones" />
+<img height="165" src="https://streak-stats.demolab.com/?user=adrianpalacios782-dotcom&hide_border=true&locale=es" alt="Racha de contribuciones" />
 
 </div>
 
